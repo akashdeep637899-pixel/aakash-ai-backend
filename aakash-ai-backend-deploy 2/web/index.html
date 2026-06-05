@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aakash AI</title>
+    <meta name="theme-color" content="#172026" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Aakash AI" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="assistant-layout cyber-grid" aria-label="Aakash AI assistant">
+        <aside class="side-panel">
+          <div class="brand">
+            <div class="brand-mark">AI</div>
+            <div>
+              <p class="eyebrow">Secure Local Node</p>
+              <h1>Aakash AI</h1>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="mode-select">Mode</label>
+            <select id="mode-select">
+              <option value="general">General</option>
+              <option value="teacher">Teacher</option>
+              <option value="coder">Coder</option>
+              <option value="business">Business</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <p class="label">Quick prompts</p>
+            <button class="prompt-chip" type="button" data-prompt="Teach me how to build AI step by step.">Learn AI</button>
+            <button class="prompt-chip" type="button" data-prompt="How can we make this chatbot more professional?">Improve app</button>
+            <button class="prompt-chip" type="button" data-prompt="Give me a simple business idea that can start with AI.">Business idea</button>
+          </div>
+
+          <div class="signal-stack">
+            <div class="signal-row"><span></span><p>Encrypted local runtime</p></div>
+            <div class="signal-row"><span></span><p>Private API bridge</p></div>
+            <div class="signal-row"><span></span><p>Live reasoning console</p></div>
+          </div>
+
+          <div class="meta-box">
+            <span id="api-status" class="status">Checking</span>
+            <span id="chat-count">0 chats</span>
+          </div>
+
+          <button id="clear-button" class="secondary-button" type="button">Clear chat</button>
+        </aside>
+
+        <section class="chat-panel">
+          <header class="chat-header">
+            <div>
+              <p class="eyebrow">Cyber Ops Assistant</p>
+              <h2>Ask anything. Build securely.</h2>
+            </div>
+            <span id="live-status" class="status">Ready</span>
+          </header>
+
+          <div id="messages" class="messages" aria-live="polite">
+            <div class="message ai">
+              <div class="message-meta">Aakash AI</div>
+              <p>Secure channel online. I am ready. Ask in any language.</p>
+            </div>
+          </div>
+
+          <form id="chat-form" class="composer">
+            <textarea
+              id="message-input"
+              name="message"
+              rows="2"
+              placeholder="Type your message..."
+              autocomplete="off"
+            ></textarea>
+            <button id="send-button" type="submit">Send</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

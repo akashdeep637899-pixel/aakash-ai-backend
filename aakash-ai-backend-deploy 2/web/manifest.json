@@ -1,0 +1,19 @@
+{
+  "name": "Aakash AI",
+  "short_name": "Aakash AI",
+  "description": "Professional multilingual AI assistant for mobile and desktop.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2f5",
+  "theme_color": "#172026",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
